@@ -68,7 +68,7 @@ I'm currently developing my skills in Python, data analysis and software develop
 - Learn Rust for systems programming and performance-oriented development.
 - Build practical projects across different areas of software development.
 - Continuously expand my technical knowledge and problem-solving skills.
-- 
+
 ---
 
 ### 📂 Projects
